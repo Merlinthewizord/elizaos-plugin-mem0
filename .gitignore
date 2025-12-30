@@ -1,0 +1,10 @@
+dist
+node_modules
+.env
+.DS_Store
+*.log
+*.tgz
+package/
+mem0-llms-full.txt
+mem0-sitemap.xml
+
